@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Publicité Facebook — Formation Complète · 1 900 FCFA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700&family=Instrument+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════
+   RESET + VARIABLES
+═══════════════════════════════════════ */
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+:root {
+  --or:        #F5A623;
+  --or-2:      #E8960F;
+  --or-glow:   rgba(245,166,35,.35);
+  --or-soft:   rgba(245,166,35,.12);
+  --or-text:   #FFF8EC;
+  --noir:      #080808;
+  --noir-2:    #111111;
+  --noir-3:    #1A1A1A;
+  --blanc:     #FAFAF7;
+  --gris-1:    #F2F1EE;
+  --gris-2:    #E4E3DF;
+  --gris-t:    #888880;
+  --texte:     #1C1C1A;
+  --vert:      #1DBF73;
+  --vert-bg:   #F0FFF6;
+  --vert-brd:  #A8ECC8;
+  --rouge:     #D94F3D;
+  --rouge-bg:  #FFF5F4;
+  --rouge-brd: #F5B8B2;
+  --bleu:      #1877F2;
+  --r:         14px;
+  --r-sm:      8px;
+  --shadow:    0 4px 24px rgba(0,0,0,.06);
+  --shadow-md: 0 8px 40px rgba(0,0,0,.10);
+}
+/*
+  FLUID TYPOGRAPHY
+  Base: 14px (320px) → 16px (1200px) — toutes les tailles s'adaptent automatiquement
+*/
+html {
+  scroll-behavior: smooth;
+  font-size: clamp(14px, calc(12.8px + 0.375vw), 16px);
+}
+body {
+  font-family: 'Instrument Sans', system-ui, sans-serif;
+  background: var(--blanc);
+  color: var(--texte);
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+.syne { font-family: 'Syne', sans-serif; }
+.display {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+.label {
+  font-size: clamp(0.6rem, 1.8vw, 0.7rem);
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--or);
+}
+
+/* ═══════════════════════════════════════
+   LAYOUT
+═══════════════════════════════════════ */
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+.section { padding: 64px 0; }
+.section-sm { padding: 40px 0; }
+
+/* ═══════════════════════════════════════
+   URGENCY BAR
+═══════════════════════════════════════ */
+.urgency {
+  background: var(--rouge);
+  color: #fff;
+  text-align: center;
+  padding: 11px 16px;
+  font-size: clamp(0.7rem, 2.2vw, 0.82rem);
+  font-weight: 600;
+  letter-spacing: .04em;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+.urgency strong { background: rgba(255,255,255,.18); padding: 2px 8px; border-radius: 4px; margin-left: 6px; }
+.blink { animation: blink 1.4s step-start infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+/* ═══════════════════════════════════════
+   HERO
+═══════════════════════════════════════ */
+.hero {
+  background: var(--noir);
+  position: relative;
+  overflow: hidden;
+  padding: 72px 0 60px;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 90% -10%, rgba(245,166,35,.22) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 40% at -10% 100%, rgba(245,166,35,.10) 0%, transparent 60%);
+}
+.hero-grid {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+.hero-noise {
+  position: absolute; inset: 0;
+  opacity: .04;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.hero .wrap { position: relative; z-index: 1; }
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--or-soft);
+  border: 1px solid rgba(245,166,35,.3);
+  color: var(--or);
+  font-size: clamp(0.62rem, 1.8vw, 0.72rem);
+  font-weight: 600;
+  letter-spacing: .10em;
+  text-transform: uppercase;
+  padding: clamp(5px,1.5vw,7px) clamp(10px,3vw,16px);
+  border-radius: 30px;
+  margin-bottom: 28px;
+  animation: fadeUp .6s ease both;
+}
+.hero-badge::before { content: '🎯'; font-size: .9rem; }
+
+.hero h1 {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.65rem, 5.5vw, 3.4rem);
+  line-height: 1.10;
+  letter-spacing: -.022em;
+  color: #fff;
+  margin-bottom: 22px;
+  animation: fadeUp .6s .1s ease both;
+}
+.hero h1 em { color: var(--or); font-style: normal; }
+
+.hero-sub {
+  font-size: clamp(0.88rem, 2.5vw, 1.08rem);
+  color: rgba(255,255,255,.55);
+  max-width: 560px;
+  margin-bottom: 36px;
+  animation: fadeUp .6s .2s ease both;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+  animation: fadeUp .6s .25s ease both;
+}
+.price-old {
+  font-size: clamp(0.75rem, 2.2vw, 0.9rem);
+  color: rgba(255,255,255,.35);
+  text-decoration: line-through;
+}
+.price-sep { color: rgba(255,255,255,.2); }
+.price-now {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  font-weight: 700;
+  color: var(--or);
+  letter-spacing: -.02em;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: clamp(0.88rem, 2.5vw, 1rem);
+  padding: clamp(14px,3.5vw,18px) clamp(20px,5vw,32px);
+  border-radius: var(--r);
+  cursor: pointer;
+  border: none;
+  transition: transform .18s, box-shadow .18s, background .18s;
+  text-align: center;
+  letter-spacing: .01em;
+}
+.btn-primary {
+  background: var(--or);
+  color: var(--noir);
+  box-shadow: 0 6px 32px var(--or-glow);
+  animation: fadeUp .6s .3s ease both, pulse-cta 3s 1s ease-in-out infinite;
+}
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 12px 48px var(--or-glow); }
+@keyframes pulse-cta {
+  0%,100% { box-shadow: 0 6px 32px rgba(245,166,35,.35); }
+  50%      { box-shadow: 0 10px 52px rgba(245,166,35,.6); }
+}
+.btn-full { width: 100%; }
+.btn-arrow::after { content: '→'; font-size: 1.1rem; transition: transform .2s; }
+.btn-primary:hover .btn-arrow::after { transform: translateX(4px); }
+
+.hero-trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+  animation: fadeUp .6s .4s ease both;
+}
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: clamp(0.68rem, 2vw, 0.78rem);
+  font-weight: 400;
+  color: rgba(255,255,255,.4);
+}
+.trust-item span { font-size: .9rem; }
+
+/* ═══════════════════════════════════════
+   SITUATION / QUOTE BLOCK
+═══════════════════════════════════════ */
+.quote-block {
+  position: relative;
+  background: linear-gradient(135deg, #FFF8EC 0%, #FFF3DC 100%);
+  border-left: 4px solid var(--or);
+  border-radius: 0 var(--r) var(--r) 0;
+  padding: 28px 28px 28px 32px;
+  font-size: clamp(0.88rem, 2.5vw, 1rem);
+  font-style: italic;
+  color: #5A4000;
+  line-height: 1.75;
+  margin: 32px 0;
+}
+.quote-block::before {
+  content: '\201C';
+  font-family: 'Syne', sans-serif;
+  font-size: 5rem;
+  color: var(--or);
+  opacity: .2;
+  position: absolute;
+  top: -12px; left: 14px;
+  line-height: 1;
+}
+
+/* ═══════════════════════════════════════
+   PAIN BLOCK
+═══════════════════════════════════════ */
+.pain-grid {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+}
+.pain-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  background: var(--rouge-bg);
+  border: 1px solid var(--rouge-brd);
+  border-radius: var(--r-sm);
+  padding: 16px 18px;
+  transition: transform .2s;
+}
+.pain-item:hover { transform: translateX(4px); }
+.pain-icon { font-size: 1.3rem; flex-shrink: 0; margin-top: 1px; }
+.pain-text { font-size: clamp(0.82rem, 2.3vw, 0.92rem); color: #5a1a12; line-height: 1.6; }
+
+/* ═══════════════════════════════════════
+   SOLUTION CARD
+═══════════════════════════════════════ */
+.solution-card {
+  background: var(--noir);
+  border-radius: 20px;
+  padding: clamp(32px, 5vw, 52px);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.solution-card::before {
+  content: '';
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(245,166,35,.18) 0%, transparent 70%);
+}
+.solution-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--vert);
+  color: #fff;
+  font-size: clamp(0.62rem, 1.8vw, 0.72rem);
+  font-weight: 600;
+  letter-spacing: .10em;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  border-radius: 30px;
+  margin-bottom: 20px;
+}
+.solution-card h2 { color: #fff; }
+.solution-card p { color: rgba(255,255,255,.55); max-width: 520px; margin: 0 auto; }
+
+/* ═══════════════════════════════════════
+   MODULE LIST
+═══════════════════════════════════════ */
+.modules-list { display: grid; gap: 12px; margin-top: 28px; }
+.module-item {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 16px;
+  align-items: start;
+  background: #fff;
+  border: 1px solid var(--gris-2);
+  border-radius: var(--r);
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+  transition: box-shadow .2s, transform .2s, border-color .2s;
+}
+.module-item:hover { transform: translateX(5px); border-color: var(--or); box-shadow: var(--shadow-md); }
+.module-num {
+  width: 44px; height: 44px;
+  background: var(--noir);
+  color: var(--or);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: clamp(0.72rem, 1.8vw, 0.82rem);
+  letter-spacing: .06em;
+  flex-shrink: 0;
+}
+.module-bonus .module-num { background: var(--or); color: var(--noir); }
+.module-info strong { display: block; font-size: clamp(0.85rem, 2.4vw, 0.95rem); font-weight: 600; color: var(--texte); margin-bottom: 4px; }
+.module-info span { font-size: clamp(0.75rem, 2vw, 0.82rem); color: var(--gris-t); line-height: 1.5; font-weight: 400; }
+
+/* ═══════════════════════════════════════
+   BENEFITS
+═══════════════════════════════════════ */
+.benefits-list { display: grid; gap: 10px; margin-top: 24px; }
+.benefit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: clamp(0.84rem, 2.4vw, 0.93rem);
+  color: var(--texte);
+  padding: 10px 0;
+  border-bottom: 1px solid var(--gris-2);
+}
+.benefit-item:last-child { border-bottom: none; }
+.benefit-check {
+  width: 22px; height: 22px;
+  background: var(--vert);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+  font-size: .7rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* ═══════════════════════════════════════
+   FOR WHO
+═══════════════════════════════════════ */
+.for-who-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 24px;
+}
+@media (max-width: 500px) { .for-who-grid { grid-template-columns: 1fr; } }
+.for-card {
+  border-radius: var(--r);
+  padding: 24px 20px;
+}
+.for-card.yes { background: var(--vert-bg); border: 1px solid var(--vert-brd); }
+.for-card.no  { background: var(--rouge-bg); border: 1px solid var(--rouge-brd); }
+.for-card-title {
+  font-weight: 600;
+  font-size: clamp(0.8rem, 2.2vw, 0.88rem);
+  margin-bottom: 14px;
+  display: flex; align-items: center; gap: 8px;
+}
+.for-card.yes .for-card-title { color: #0f5c30; }
+.for-card.no  .for-card-title { color: #9b2335; }
+.for-list { list-style: none; display: grid; gap: 9px; }
+.for-list li {
+  font-size: clamp(0.76rem, 2vw, 0.84rem);
+  line-height: 1.5;
+  padding-left: 20px;
+  position: relative;
+}
+.for-card.yes .for-list li { color: #1a5c30; }
+.for-card.no  .for-list li { color: #7a0020; }
+.for-card.yes .for-list li::before { content: '✓'; position: absolute; left: 0; color: var(--vert); font-weight: 600; }
+.for-card.no  .for-list li::before { content: '✗'; position: absolute; left: 0; color: var(--rouge); font-weight: 600; }
+
+/* ═══════════════════════════════════════
+   TESTIMONIALS
+═══════════════════════════════════════ */
+.temos { display: grid; gap: 16px; margin-top: 28px; }
+.temo {
+  background: #fff;
+  border: 1px solid var(--gris-2);
+  border-radius: var(--r);
+  padding: 24px;
+  box-shadow: var(--shadow);
+  position: relative;
+}
+.temo::before {
+  content: '\201C';
+  font-family: 'Syne', sans-serif;
+  font-size: 4rem;
+  color: var(--or);
+  opacity: .15;
+  position: absolute;
+  top: 4px; left: 16px;
+  line-height: 1;
+}
+.temo-text {
+  font-style: italic;
+  font-size: clamp(0.82rem, 2.3vw, 0.92rem);
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 18px;
+  padding-top: 8px;
+}
+.temo-author { display: flex; align-items: center; gap: 12px; }
+.temo-avatar {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: .95rem;
+  color: #fff;
+  flex-shrink: 0;
+}
+.temo-name { font-weight: 600; font-size: clamp(0.8rem, 2.2vw, 0.88rem); color: var(--texte); }
+.temo-role { font-size: clamp(0.7rem, 1.8vw, 0.77rem); color: var(--gris-t); margin-top: 1px; }
+.stars { color: var(--or); font-size: clamp(0.72rem, 2vw, 0.8rem); margin-top: 2px; letter-spacing: 2px; }
+
+/* ═══════════════════════════════════════
+   GUARANTEE
+═══════════════════════════════════════ */
+.guarantee {
+  background: var(--vert-bg);
+  border: 2px solid var(--vert);
+  border-radius: 20px;
+  padding: 36px 28px;
+  text-align: center;
+}
+.guarantee-icon { font-size: 3rem; margin-bottom: 14px; }
+.guarantee h3 { font-family: 'Syne', sans-serif; font-size: clamp(1.05rem, 3.5vw, 1.3rem); font-weight: 700; color: #0a4a25; margin-bottom: 12px; }
+.guarantee p { color: #1a6040; font-size: clamp(0.82rem, 2.3vw, 0.92rem); max-width: 480px; margin: 0 auto; }
+
+/* ═══════════════════════════════════════
+   PRICE SECTION
+═══════════════════════════════════════ */
+.price-section {
+  background: var(--noir);
+  border-radius: 20px;
+  padding: clamp(32px, 5vw, 52px);
+  color: #fff;
+  text-align: center;
+}
+.value-table { text-align: left; margin: 28px 0; }
+.value-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,.07);
+  font-size: clamp(0.78rem, 2.2vw, 0.88rem);
+}
+.value-row:last-child { border-bottom: none; }
+.value-label { color: rgba(255,255,255,.45); }
+.value-price { color: rgba(255,255,255,.5); font-weight: 500; }
+.value-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0 0;
+  font-size: clamp(0.84rem, 2.3vw, 0.95rem);
+  border-top: 1px solid rgba(255,255,255,.12);
+  margin-top: 2px;
+}
+.value-total .value-label { color: rgba(255,255,255,.7); font-weight: 600; }
+.value-total .value-price { text-decoration: line-through; color: rgba(255,255,255,.3); }
+
+.big-price {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2.2rem, 9vw, 4.5rem);
+  font-weight: 700;
+  color: var(--or);
+  letter-spacing: -.03em;
+  line-height: 1;
+  margin: 6px 0 4px;
+}
+.price-note { color: rgba(255,255,255,.3); font-size: clamp(0.7rem, 1.8vw, 0.78rem); margin-bottom: 28px; }
+
+/* ═══════════════════════════════════════
+   FAQ
+═══════════════════════════════════════ */
+.faq { display: grid; gap: 8px; margin-top: 28px; }
+.faq-item {
+  background: #fff;
+  border: 1px solid var(--gris-2);
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  transition: border-color .2s;
+}
+.faq-item.open { border-color: var(--or); }
+.faq-q {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-family: inherit;
+  font-size: clamp(0.82rem, 2.3vw, 0.92rem);
+  font-weight: 500;
+  color: var(--texte);
+  gap: 12px;
+}
+.faq-icon {
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  background: var(--gris-1);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem;
+  color: var(--or);
+  flex-shrink: 0;
+  font-weight: 300;
+  transition: background .2s, transform .3s;
+}
+.faq-item.open .faq-icon { background: var(--or); color: var(--noir); transform: rotate(45deg); }
+.faq-a {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .35s ease, padding .35s ease;
+  font-size: clamp(0.8rem, 2.2vw, 0.88rem);
+  color: var(--gris-t);
+  line-height: 1.7;
+  padding: 0 18px;
+}
+.faq-item.open .faq-a { max-height: 200px; padding: 0 18px 18px; }
+
+/* ═══════════════════════════════════════
+   FINAL CTA BANNER
+═══════════════════════════════════════ */
+.final-cta {
+  background: var(--gris-1);
+  border-radius: 20px;
+  padding: clamp(32px, 5vw, 52px);
+  text-align: center;
+  border: 2px dashed var(--gris-2);
+}
+.final-cta h2 { font-family: 'Syne', sans-serif; font-size: clamp(1.4rem, 4vw, 2rem); font-weight: 700; color: var(--texte); margin-bottom: 12px; }
+.final-cta p { color: var(--gris-t); font-size: clamp(0.82rem, 2.3vw, 0.92rem); margin-bottom: 28px; max-width: 460px; margin-left: auto; margin-right: auto; }
+
+/* ═══════════════════════════════════════
+   SECTION DIVIDER
+═══════════════════════════════════════ */
+.divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gris-2), transparent);
+  margin: 0;
+}
+
+/* ═══════════════════════════════════════
+   HEADING SYSTEM
+═══════════════════════════════════════ */
+.section-heading {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.2rem, 4.5vw, 2.2rem);
+  line-height: 1.15;
+  letter-spacing: -.018em;
+  color: var(--texte);
+  margin-bottom: 14px;
+}
+.section-heading.light { color: #fff; }
+.section-intro { font-size: clamp(0.86rem, 2.4vw, 0.97rem); color: var(--gris-t); margin-bottom: 8px; font-weight: 400; }
+.section-intro.light { color: rgba(255,255,255,.5); }
+
+/* ═══════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════ */
+footer {
+  background: var(--noir);
+  color: rgba(255,255,255,.25);
+  text-align: center;
+  padding: 32px 20px;
+  font-size: clamp(0.7rem, 1.8vw, 0.77rem);
+  line-height: 1.9;
+}
+footer a { color: rgba(255,255,255,.35); }
+
+/* ═══════════════════════════════════════
+   FLOATING CTA (mobile)
+═══════════════════════════════════════ */
+.float-cta {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  padding: 14px 16px;
+  background: rgba(8,8,8,.96);
+  backdrop-filter: blur(12px);
+  z-index: 800;
+  border-top: 1px solid rgba(245,166,35,.3);
+}
+@media (max-width: 640px) { .float-cta { display: block; } }
+.float-cta .btn { font-size: clamp(0.82rem, 2.3vw, 0.92rem); padding: clamp(13px,3vw,15px) 20px; border-radius: var(--r-sm); }
+
+/* ═══════════════════════════════════════
+   SCROLL ANIMATIONS
+═══════════════════════════════════════ */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity .55s ease, transform .55s ease;
+}
+.reveal.visible { opacity: 1; transform: none; }
+.reveal-delay-1 { transition-delay: .08s; }
+.reveal-delay-2 { transition-delay: .16s; }
+.reveal-delay-3 { transition-delay: .24s; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ═══════════════════════════════════════
+   UTILITY
+═══════════════════════════════════════ */
+.mt-4 { margin-top: 16px; }
+.mt-6 { margin-top: 24px; }
+.mt-8 { margin-top: 32px; }
+.mb-8 { margin-bottom: 32px; }
+.text-center { text-align: center; }
+.or { color: var(--or); }
+.strong { font-weight: 600; color: var(--texte); }
+
+/* ═══════════════════════════════════════
+   RESPONSIVE TWEAKS
+═══════════════════════════════════════ */
+/* ═══════════════════════════════════════
+   RESPONSIVE BREAKPOINTS
+═══════════════════════════════════════ */
+
+/* ── Large desktop (1200px+) ── */
+@media (min-width: 1200px) {
+  .wrap { max-width: 760px; }
+  .section { padding: 72px 0; }
+}
+
+/* ── Tablet (601–900px) ── */
+@media (max-width: 900px) {
+  .hero { padding: 56px 0 48px; }
+  .section { padding: 52px 0; }
+  .solution-card, .price-section { padding: 36px 28px; }
+  .guarantee { padding: 28px 22px; }
+}
+
+/* ── Mobile large (481–600px) ── */
+@media (max-width: 600px) {
+  .wrap { padding: 0 16px; }
+  .section { padding: 44px 0; }
+  .hero { padding: 44px 0 40px; }
+  .hero h1 { letter-spacing: -.018em; }
+  .hero-trust { gap: 10px; }
+  .price-row { gap: 8px; }
+  .module-item { grid-template-columns: 40px 1fr; gap: 12px; padding: 14px 16px; }
+  .module-num { width: 40px; height: 40px; }
+  .solution-card, .price-section { padding: 28px 20px; border-radius: 16px; }
+  .guarantee { padding: 24px 18px; border-radius: 16px; }
+  .final-cta { padding: 28px 20px; }
+  .temo { padding: 20px 18px; }
+  .for-card { padding: 18px 16px; }
+  .value-table { margin: 20px 0; }
+}
+
+/* ── Mobile small (≤480px) ── */
+@media (max-width: 480px) {
+  .wrap { padding: 0 14px; }
+  .section { padding: 36px 0; }
+  .hero { padding: 36px 0 32px; }
+  .hero-badge { margin-bottom: 18px; }
+  .price-row { gap: 6px; flex-direction: column; align-items: flex-start; }
+  .price-sep { display: none; }
+  .hero-trust { flex-direction: column; gap: 8px; }
+  .module-item { grid-template-columns: 36px 1fr; gap: 10px; padding: 12px 14px; }
+  .module-num { width: 36px; height: 36px; border-radius: 8px; }
+  .for-who-grid { grid-template-columns: 1fr; gap: 12px; }
+  .solution-card, .price-section { padding: 24px 16px; border-radius: 14px; }
+  .guarantee { padding: 20px 16px; border-radius: 14px; }
+  .guarantee-icon { font-size: 2.4rem; }
+  .temo { padding: 18px 14px; }
+  .for-card { padding: 16px 14px; }
+  .quote-block { padding: 20px 18px 20px 22px; }
+  .final-cta { padding: 24px 16px; border-radius: 14px; }
+  .pain-item { padding: 13px 14px; gap: 10px; }
+  .pain-icon { font-size: 1.1rem; }
+  .value-table { margin: 16px 0; }
+  .faq-q { padding: 14px 14px; }
+  .faq-a { padding: 0 14px; }
+  .faq-item.open .faq-a { padding: 0 14px 14px; }
+  .section-sm { padding: 28px 0 60px; }
+}
+
+/* ── Very small (≤360px) ── */
+@media (max-width: 360px) {
+  .wrap { padding: 0 12px; }
+  .hero { padding: 28px 0 26px; }
+  .module-item { grid-template-columns: 32px 1fr; gap: 9px; padding: 11px 12px; }
+  .module-num { width: 32px; height: 32px; border-radius: 7px; font-size: 0.62rem; }
+  .solution-card, .price-section { padding: 20px 14px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════
+     URGENCY BAR
+═══════════════════════════════ -->
+<div class="urgency">
+  🔥 Offre limitée ce mois-ci — <strong class="blink">Places disponibles</strong>
+</div>
+
+<!-- ═══════════════════════════════
+     HERO
+═══════════════════════════════ -->
+<header class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-noise"></div>
+  <div class="wrap">
+    <div class="hero-badge">Formation Publicité Facebook</div>
+    <h1>
+      Apprends à <em>générer des revenus réels</em> avec Facebook Ads<br>depuis ton téléphone
+    </h1>
+    <p class="hero-sub">
+      La méthode concrète pour lancer tes premières campagnes, attirer des clients et gagner de l'argent — même si tu pars de zéro.
+    </p>
+    <div class="price-row">
+      <span class="price-old">Valeur : 15 000 FCFA</span>
+      <span class="price-sep">→</span>
+      <span class="price-now">1 900 FCFA</span>
+    </div>
+    <a href="#commander" class="btn btn-primary btn-arrow">
+      Je veux accéder maintenant&nbsp;
+    </a>
+    <div class="hero-trust">
+      <span class="trust-item"><span>📲</span> Accès immédiat après paiement</span>
+      <span class="trust-item"><span>🔒</span> Paiement sécurisé Mobile Money</span>
+      <span class="trust-item"><span>🛡️</span> Remboursé si non satisfait</span>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════
+     PROBLÈME
+═══════════════════════════════ -->
+<section class="section">
+  <div class="wrap">
+    <p class="label reveal">Le problème</p>
+    <h2 class="section-heading reveal reveal-delay-1">Tu travailles dur.<br>Mais l'argent ne suit pas.</h2>
+    <p class="section-intro reveal reveal-delay-2">Que tu sois étudiant, sans emploi ou salarié — tu as sûrement déjà pensé :</p>
+    <div class="quote-block reveal reveal-delay-3">
+      Chaque matin tu te lèves sans savoir d'où viendra l'argent du mois. Tu vois des gens vendre en ligne, gagner leur vie depuis leur téléphone. Et toi tu te demandes : <strong>pourquoi pas moi ?</strong>
+    </div>
+    <p class="section-intro reveal" style="margin-top:0">Le problème n'est pas ton manque de talent. C'est que <span class="strong">personne ne t'a encore montré la bonne méthode.</span></p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════
+     DOULEUR
+═══════════════════════════════ -->
+<section class="section">
+  <div class="wrap">
+    <p class="label reveal">La vraie douleur</p>
+    <h2 class="section-heading reveal reveal-delay-1">Ce que personne ne t'a<br>encore dit clairement</h2>
+    <div class="pain-grid mt-6">
+      <div class="pain-item reveal reveal-delay-1">
+        <span class="pain-icon">😩</span>
+        <span class="pain-text">Tu regardes des vidéos YouTube sur "comment gagner de l'argent" depuis des mois. Sans résultat concret.</span>
+      </div>
+      <div class="pain-item reveal reveal-delay-2">
+        <span class="pain-icon">😤</span>
+        <span class="pain-text">Tu as essayé de vendre sur WhatsApp ou Facebook — mais personne n'a acheté.</span>
+      </div>
+      <div class="pain-item reveal reveal-delay-3">
+        <span class="pain-icon">💸</span>
+        <span class="pain-text">Tu dépends encore de ta famille, d'un petit boulot instable, ou d'une bourse qui ne suffit pas.</span>
+      </div>
+      <div class="pain-item reveal">
+        <span class="pain-icon">😔</span>
+        <span class="pain-text">Tu vois des gens de ton âge réussir en ligne, mais tu ne sais pas ce qu'ils font différemment.</span>
+      </div>
+      <div class="pain-item reveal reveal-delay-1">
+        <span class="pain-icon">⏳</span>
+        <span class="pain-text">Chaque mois qui passe, tu te dis que c'est trop tard — alors que ce n'est pas vrai.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════
+     SOLUTION
+═══════════════════════════════ -->
+<section class="section">
+  <div class="wrap">
+    <div class="solution-card reveal">
+      <div class="solution-badge">✅ La solution</div>
+      <h2 class="section-heading light">La formation qui t'apprend à utiliser Facebook Ads pour vendre et générer des revenus</h2>
+      <p class="section-intro light mt-4">Facebook compte plus de 250 millions d'utilisateurs actifs en Afrique. Des millions de personnes au Bénin, au Sénégal, en Côte d'Ivoire, au Cameroun, au Togo achètent chaque jour sur internet.</p>
+      <p class="section-intro light mt-4" style="margin-bottom:0">Cette formation te montre <strong style="color:#fff">exactement comment cibler ces acheteurs et leur vendre</strong> — de façon simple, depuis ton téléphone.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════
+     CONTENU
+═══════════════════════════════ -->
+<section class="section">
+  <div class="wrap">
+    <p class="label reveal">Ce que tu reçois</p>
+    <h2 class="section-heading reveal reveal-delay-1">Voici exactement ce qui<br>est inclus dans la formation</h2>
+    <p class="section-intro reveal reveal-delay-2">Un pack complet pour passer de zéro à ta première vente en ligne.</p>
+    <div class="modules-list mt-6">
+      <div class="module-item reveal reveal-delay-1">
+        <div class="module-num">M1</div>
+        <div class="module-info">
+          <strong>Les bases de Facebook Ads</strong>
+          <span>Comment fonctionne la pub Facebook, la structure des campagnes, les objectifs et le budget minimum.</span>
+        </div>
+      </div>
+      <div class="module-item reveal reveal-delay-2">
+        <div class="module-num">M2</div>
+        <div class="module-info">
+          <strong>Créer ton Business Manager</strong>
+          <span>Compte publicitaire, Page Facebook pro, et moyen de paiement Mobile Money étape par étape.</span>
+        </div>
+      </div>
+      <div class="module-item reveal reveal-delay-3">
+        <div class="module-num">M3</div>
+        <div class="module-info">
+          <strong>Cibler le bon public</strong>
+          <span>Définir ton client idéal, sélectionner les bons intérêts, calibrer la taille d'audience pour ne pas gaspiller.</span>
+        </div>
+      </div>
+      <div class="module-item reveal">
+        <div class="module-num">M4</div>
+        <div class="module-info">
+          <strong>Créer une publicité qui vend</strong>
+          <span>Formule AIDA adaptée, 5 accroches qui fonctionnent, visuels avec Canva depuis ton téléphone.</span>
+        </div>
+      </div>
+      <div class="module-item reveal reveal-delay-1">
+        <div class="module-num">M5</div>
+        <div class="module-info">
+          <strong>Lancer, analyser et optimiser</strong>
+          <span>Métriques clés, A/B test, scaler progressivement et proposer le service à des clients locaux.</span>
+        </div>
+      </div>
+      <div class="module-item module-bonus reveal reveal-delay-2">
+        <div class="module-num">🎁</div>
+        <div class="module-info">
+          <strong>BONUS — Templates & scripts prêts à l'emploi</strong>
+          <span>3 modèles de textes pub, script vidéo 30 secondes, grille de budget 30 jours, 20 niches rentables.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════
+     BÉNÉFICES
+═══════════════════════════════ -->
+<section class="section">
+  <div class="wrap">
+    <p class="label reveal">Ce que tu vas obtenir</p>
+    <h2 class="section-heading reveal reveal-delay-1">Ce que cette formation change<br>concrètement dans ta vie</h2>
+    <div class="benefits-list mt-6">
+      <div class="benefit-item reveal reveal-delay-1">
+        <div class="benefit-check">✓</div>
+        <span>Tu sais créer une pub Facebook qui génère de <strong class="strong">vraies demandes clients</strong> — pas juste des "likes"</span>
+      </div>
+      <div class="benefit-item reveal reveal-delay-2">
+        <div class="benefit-check">✓</div>
+        <span>Tu peux <strong class="strong">proposer ce service à des commerçants locaux</strong> et être payé pour ça</span>
+      </div>
+      <div class="benefit-item reveal reveal-delay-3">
+        <div class="benefit-check">✓</div>
+        <span>Tu peux lancer ton propre produit ou service et <strong class="strong">attirer des acheteurs</strong></span>
+      </div>
+      <div class="benefit-item reveal">
+        <div class="benefit-check">✓</div>
+        <span>Tu n'as plus besoin d'un bureau, d'un patron ou d'un diplôme pour <strong class="strong">gagner de l'argent</strong></span>
+      </div>
+      <div class="benefit-item reveal reveal-delay-1">
+        <div class="benefit-check">✓</div>
+        <span>Tu construis une <strong class="strong">compétence rare et demandée</strong> sur le marché africain</span>
+      </div>
+      <div class="benefit-item reveal reveal-delay-2">
+        <div class="benefit-check">✓</div>
+        <span>Tu commences avec un petit budget et <strong class="strong">scales progressivement</strong></span>
+      </div>
+      <div class="benefit-item reveal reveal-delay-3">
+        <div class="benefit-check">✓</div>
+        <span>Tout se fait <strong class="strong">depuis ton téléphone</strong> — où que tu sois</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════
+     POUR QUI
+═══════════════════════════════ -->
+<section class="section">
+  <div class="wrap">
+    <p class="label reveal">À qui ça s'adresse ?</p>
+    <h2 class="section-heading reveal reveal-delay-1">Est-ce que c'est fait pour toi ?</h2>
+    <div class="for-who-grid">
+      <div class="for-card yes reveal reveal-delay-1">
+        <div class="for-card-title">✅ Oui si tu es</div>
+        <ul class="for-list">
+          <li>Étudiant qui cherche un revenu complémentaire</li>
+          <li>Sans emploi et motivé à apprendre</li>
+          <li>Commerçant qui veut vendre en ligne</li>
+          <li>Freelance à la recherche de clients</li>
+          <li>Débutant total, zéro expérience</li>
+        </ul>
+      </div>
+      <div class="for-card no reveal reveal-delay-2">
+        <div class="for-card-title">❌ Non si tu veux</div>
+        <ul class="for-list">
+          <li>T'enrichir sans rien faire</li>
+          <li>Des résultats sans effort</li>
+          <li>Une formation niveau expert</li>
+          <li>Un "système magique" automatique</li>
+        </ul>
+      </div>
+    </div>
+    <p class="section-intro mt-6 reveal">Cette formation est honnête. Elle te donne les bases solides pour démarrer. <span class="strong">Ce que tu en feras dépend de toi.</span></p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════
+     TÉMOIGNAGES
+═══════════════════════════════ -->
+<section class="section" style="background:var(--gris-1)">
+  <div class="wrap">
+    <p class="label reveal">Ils ont appliqué. Ils témoignent.</p>
+    <h2 class="section-heading reveal reveal-delay-1">Des résultats réels,<br>pas des promesses</h2>
+    <div class="temos">
+      <div class="temo reveal reveal-delay-1">
+        <p class="temo-text">J'étais étudiant sans revenus. Après cette formation, j'ai proposé mes services à 3 boutiques de mon quartier. Maintenant je gagne entre 50 000 et 80 000 FCFA par mois en gérant leurs pubs Facebook.</p>
+        <div class="temo-author">
+          <div class="temo-avatar" style="background:#2563EB">K</div>
+          <div>
+            <div class="temo-name">Kofi A.</div>
+            <div class="temo-role">Étudiant en L2, Cotonou 🇧🇯</div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="temo reveal reveal-delay-2">
+        <p class="temo-text">J'avais peur que ce soit trop compliqué. Mais tout est bien expliqué, étape par étape. En 2 semaines j'avais lancé ma première vraie campagne. J'ai eu mes premiers clients grâce à ça.</p>
+        <div class="temo-author">
+          <div class="temo-avatar" style="background:#7C3AED">A</div>
+          <div>
+            <div class="temo-name">Aminata S.</div>
+            <div class="temo-role">Vendeuse de vêtements, Dakar 🇸🇳</div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="temo reveal reveal-delay-3">
+        <p class="temo-text">Le bonus de templates valait à lui seul 10x le prix. J'ai appliqué les modèles pour vendre des formations. Résultat : 15 ventes en une semaine.</p>
+        <div class="temo-author">
+          <div class="temo-avatar" style="background:#059669">M</div>
+          <div>
+            <div class="temo-name">Moussa D.</div>
+            <div class="temo-role">Formateur digital, Abidjan 🇨🇮</div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════
+     GARANTIE
+═══════════════════════════════ -->
+<section class="section">
+  <div class="wrap">
+    <div class="guarantee reveal">
+      <div class="guarantee-icon">🛡️</div>
+      <h3>Satisfaction garantie ou remboursement</h3>
+      <p>Si tu appliques la formation et que tu n'obtiens aucun résultat dans les <strong>7 jours</strong>, on te rembourse intégralement. Sans question, sans complication. Tu ne prends aucun risque.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ═══════════════════════════════
+     PRIX + CTA PRINCIPAL
+═══════════════════════════════ -->
+<section class="section" id="commander">
+  <div class="wrap">
+    <div class="price-section reveal">
+      <p class="label" style="color:var(--or)">Récapitulatif de la valeur</p>
+      <h2 class="section-heading light mt-4">Ce que tu obtiens aujourd'hui</h2>
+      <div class="value-table">
+        <div class="value-row">
+          <span class="value-label">Formation complète (5 modules)</span>
+          <span class="value-price">10 000 FCFA</span>
+        </div>
+        <div class="value-row">
+          <span class="value-label">Pack de templates publicitaires</span>
+          <span class="value-price">3 000 FCFA</span>
+        </div>
+        <div class="value-row">
+          <span class="value-label">Scripts vidéo prêts à l'emploi</span>
+          <span class="value-price">2 000 FCFA</span>
+        </div>
+        <div class="value-total">
+          <span class="value-label">Valeur totale</span>
+          <span class="value-price">15 000 FCFA</span>
+        </div>
+      </div>
+      <p style="color:rgba(255,255,255,.3);font-size:.8rem;margin-bottom:6px">Ton prix aujourd'hui</p>
+      <div class="big-price">1 900 FCFA</div>
+      <p class="price-note">Paiement unique · Accès à vie · Disponible maintenant</p>
+      <a href="#" class="btn btn-primary btn-full btn-arrow" onclick="return false">
+        🚀 Oui, je commence maintenant &nbsp;
+      </a>
+      <p style="color:rgba(255,255,255,.25);font-size:.78rem;margin-top:14px">
+        📲 Wave · Orange Money · MTN Mobile Money · Carte Visa<br>
+        🔒 Accès immédiat après confirmation · Remboursement 7 jours
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════
+     FAQ
+═══════════════════════════════ -->
+<section class="section">
+  <div class="wrap">
+    <p class="label reveal">Questions fréquentes</p>
+    <h2 class="section-heading reveal reveal-delay-1">Tu as des questions ?<br>Voici les réponses.</h2>
+    <div class="faq mt-6">
+      <div class="faq-item reveal reveal-delay-1">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Est-ce que j'ai besoin d'un ordinateur ?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Non. Tout peut se faire depuis un smartphone Android ou iPhone. La formation est pensée pour le mobile dès le départ.</div>
+      </div>
+      <div class="faq-item reveal reveal-delay-2">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Je suis débutant total. Est-ce pour moi ?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Oui, absolument. La formation commence depuis les bases. Aucune connaissance préalable en marketing, informatique ou publicité n'est nécessaire.</div>
+      </div>
+      <div class="faq-item reveal reveal-delay-3">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Puis-je gagner de l'argent sans avoir mon propre produit ?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Oui. Tu peux proposer tes services de gestion de publicité à des commerçants, boutiques ou entreprises locales et être payé entre 25 000 et 150 000 FCFA par mois par client.</div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Comment est-ce que je reçois la formation ?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Après ton paiement, tu reçois immédiatement un lien d'accès par WhatsApp ou email. Tu peux démarrer dans les minutes qui suivent ton paiement.</div>
+      </div>
+      <div class="faq-item reveal reveal-delay-1">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Et si ça ne marche pas pour moi ?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Si tu appliques la formation sérieusement et que tu n'es pas satisfait dans les 7 jours, on te rembourse intégralement. Pas de tracas, pas de questions.</div>
+      </div>
+      <div class="faq-item reveal reveal-delay-2">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Quels moyens de paiement acceptez-vous ?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Wave, Orange Money, MTN Mobile Money, Moov Money, carte Visa prépayée. Tous les moyens de paiement courants en Afrique francophone sont acceptés.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════
+     FINAL CTA
+═══════════════════════════════ -->
+<section class="section-sm" style="padding-bottom:80px">
+  <div class="wrap">
+    <div class="final-cta reveal">
+      <h2>Ne reporte plus à demain.</h2>
+      <p>Chaque jour sans cette compétence, c'est un jour de plus où tu laisses des opportunités à quelqu'un d'autre.</p>
+      <a href="#commander" class="btn btn-primary btn-arrow">
+        Accéder à la formation — 1 900 FCFA &nbsp;
+      </a>
+      <p style="font-size:.77rem;color:var(--gris-t);margin-top:12px;margin-bottom:0">🔒 Paiement sécurisé · Accès immédiat · Remboursement 7 jours</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════
+     FOOTER
+═══════════════════════════════ -->
+<footer>
+  <p>© 2025 Formation Facebook Ads — Tous droits réservés</p>
+  <p style="margin-top:6px">
+    <a href="#">Politique de confidentialité</a> &nbsp;·&nbsp;
+    <a href="#">Conditions d'utilisation</a> &nbsp;·&nbsp;
+    <a href="#">Support WhatsApp</a>
+  </p>
+  <p style="margin-top:14px;max-width:480px;margin-left:auto;margin-right:auto">
+    Les résultats présentés sont des exemples réels mais non garantis. Vos résultats dépendent de votre effort, votre application et votre contexte.
+  </p>
+</footer>
+
+<!-- ═══════════════════════════════
+     FLOATING CTA MOBILE
+═══════════════════════════════ -->
+<div class="float-cta" id="floatCta" style="display:none">
+  <a href="#commander" class="btn btn-primary btn-full">
+    🚀 Commander — 1 900 FCFA
+  </a>
+</div>
+
+<!-- ═══════════════════════════════
+     JAVASCRIPT
+═══════════════════════════════ -->
+<script>
+// FAQ Toggle
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+
+// Scroll Reveal
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+revealEls.forEach(el => observer.observe(el));
+
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href="#commander"]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    document.getElementById('commander').scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+// Floating mobile CTA — show after hero
+const floatCta = document.getElementById('floatCta');
+const hero = document.querySelector('.hero');
+const heroObserver = new IntersectionObserver(entries => {
+  const heroVisible = entries[0].isIntersecting;
+  floatCta.style.display = heroVisible ? 'none' : 'block';
+}, { threshold: 0 });
+heroObserver.observe(hero);
+</script>
+</body>
+</html>
